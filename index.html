@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChatApp</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+<body class="light-mode">
+     <div id="home-page">
+        <header>
+            <div class="container header-content">
+                <div class="logo">
+                    <img src="https://via.placeholder.com/50x50" alt="Sidharth Tuition Classes Logo">
+                    <div class="logo-text">
+                        <h1>Sidharth Tuition Classes</h1>
+                        <p>Quality Education for Bright Future</p>
+                    </div>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Courses</a></li>
+                        <li><a href="#">Faculty</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        
+       
+        
+        <div class="container">
+            <div class="login-section">
+                <div class="login-card">
+                    <h3>Student Login</h3>
+                    <form id="login-form">
+                        <div class="form-group">
+                            <label for="username">Username</label>
+                            <input type="text" id="username" placeholder="Enter your username" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" placeholder="Enter your password" required>
+                        </div>
+                        <button type="submit" class="btn animate__animated animate__pulse">Login</button>
+
+                        <div class="forgot-password">
+                            <a href="#">Forgot Password?</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="features">
+                <div class="feature-card">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                    <h4>Experienced Faculty</h4>
+                    <p>Our teachers are highly qualified with years of experience in their respective subjects.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-book-open"></i>
+                    <h4>Comprehensive Study Material</h4>
+                    <p>We provide well-researched study material covering all aspects of the syllabus.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h4>Proven Results</h4>
+                    <p>Our students consistently achieve top ranks in school and competitive exams.</p>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h4>Contact Us</h4>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Education Street, Learning City</p>
+                        <p><i class="fas fa-phone"></i> +91 9876543210</p>
+                        <p><i class="fas fa-envelope"></i> info@sidharthtuition.com</p>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Quick Links</h4>
+                        <ul style="list-style: none;">
+                            <li><a href="#" style="color: white; text-decoration: none;">Home</a></li>
+                            <li><a href="#" style="color: white; text-decoration: none;">Courses</a></li>
+                            <li><a href="#" style="color: white; text-decoration: none;">Results</a></li>
+                            <li><a href="#" style="color: white; text-decoration: none;">Gallery</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Follow Us</h4>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="copyright">
+                    <p>&copy; 2023 Sidharth Tuition Classes. All Rights Reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Chat Page (Hidden by default) -->
+    <div id="chat-page">
+        <div class="chat-header">
+            <div class="header-left">
+                <img id="user-avatar" src="" alt="Profile">
+                <div>
+                    <h2 id="username-display">Sidharth Tuition Classes</h2>
+                    <div id="typing-indicator"></div>
+                </div>
+            </div>
+            <div class="header-right">
+                <button id="theme-toggle">🌙</button>
+                <button id="members-toggle">👥</button>
+                <button id="logout-btn">Logout</button>
+            </div>
+        </div>
+        
+        <div class="members-panel">
+            <h3>Group Members</h3>
+            <div id="members-list"></div>
+        </div>
+        
+        <div class="chat-container">
+            <div class="messages" id="messages"></div>
+            <div class="input-area">
+                <input type="text" id="message-input" placeholder="Type a message...">
+                <button id="send-btn">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
